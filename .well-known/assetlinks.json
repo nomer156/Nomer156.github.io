@@ -1,0 +1,14 @@
+[
+  {
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.nomer156.mapka.field",
+      "sha256_cert_fingerprints": [
+        "29:77:FC:40:B9:D9:93:0B:E4:B1:60:3E:A6:4C:1B:F8:DF:92:C3:0C:9F:26:DC:96:B7:28:0B:FD:6D:91:9A:E0"
+      ]
+    },
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ]
+  }
+]
